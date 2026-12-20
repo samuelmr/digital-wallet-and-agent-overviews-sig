@@ -4,6 +4,9 @@
       "stakeholders.0.contact": "https://www.rcsglobal.com/",
       "url": "https://www.spherity.com/newsroom/catena-x-certified-battery-passport-solution"
     },
+    "bc-wallet": {
+      "urlWebsite": "https://www2.gov.bc.ca/gov/content/governments/government-id/bc-wallet"
+    },
     "digital-id-wallet": {
       "urlWebsite": "https://www.thalesgroup.com/en/markets/digital-identity-and-security/government/identity/digital-identity-services/digital-id-wallet"
     },
@@ -22,33 +25,27 @@
       "urlGooglePlayStore": "https://play.google.com/store/apps/details?id=com.esatus.wallet&hl=de_DE&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1",
       "urlAppStore": "https://apps.apple.com/us/app/esatus-wallet/id1496769057?itsct=apps_box&itscg=30200"
     },
-    "anonyome-enterprise-wallet": {
-      "urlWebsite": "https://sudoplatform.com/verifiable-credentials/"
+    "forkbomb-didroom": {
+      "urlAppStore": "https://apps.apple.com/app/6670396049"
     },
     "gimly": {
       "urlWebsite": "https://gimly.io/"
     },
+    "anonyome-enterprise-wallet": {
+      "urlWebsite": "https://sudoplatform.com/verifiable-credentials/"
+    },
     "anonyome-wallet": {
       "urlWebsite": "https://sudoplatform.com/identity-wallet/"
-    },
-    "forkbomb-didroom": {
-      "urlAppStore": "https://apps.apple.com/app/6670396049"
     },
     "identry": {
       "urlAppStore": "https://apps.apple.com/us/app/identry/id1609224919"
     },
-    "lissi-wallet": {
-      "urlWebsite": "https://www.lissi.id/for-users",
-      "companyUrl": "https://www.lissi.id/"
-    },
-    "lissi-eudi-wallet-connector": {
-      "companyUrl": "https://www.lissi.id/",
-      "urlWebsite": "https://www.lissi.id/eudi-wallet-connector",
-      "urlWebApp": "https://www.lissi.id/?r=0#user-flow"
-    },
     "orbit-edge-wallet": {
       "urlGooglePlayStore": "https://play.google.com/store/apps/details?id=com.northernblock",
       "urlAppStore": "https://apps.apple.com/us/app/orbit-edge/id1508037063"
+    },
+    "mykeepin": {
+      "urlWebsite": "https://metadium.com/Portfolio/DApp/Wallet"
     },
     "organization-wallet": {
       "urlWebsite": "https://orgwallet.de/en/"
@@ -56,24 +53,22 @@
     "preparese-mobile": {
       "urlWebsite": "https://www.preparese.info/"
     },
-    "mykeepin": {
-      "urlWebsite": "https://metadium.com/Portfolio/DApp/Wallet"
-    },
-    "mattr-wallet": {
-      "urlWebsite": "https://learn.mattr.global/tutorials/wallets/overview"
-    },
     "swisssign-wallet": {
-      "companyUrl": "https://swisssign.com",
-      "urlWebsite": "https://www.swisssign.com/en/identities/wallet/"
+      "urlWebsite": "https://www.swisssign.com/en/identities/wallet/",
+      "companyUrl": "https://swisssign.com"
     },
     "trisic-id": {
       "urlGooglePlayStore": "https://play.google.com/store/apps/details?id=id.streetcred.apps.mobile",
-      "downloadSource": "https://github.com/trinsic-id/wallet-reference-app",
-      "urlAppStore": "https://apps.apple.com/us/app/trinsic-id/id1475160728"
+      "urlAppStore": "https://apps.apple.com/us/app/trinsic-id/id1475160728",
+      "downloadSource": "https://github.com/trinsic-id/wallet-reference-app"
     },
     "verida": {
       "urlGooglePlayStore": "https://play.google.com/store/apps/details?id=io.verida.vault",
+      "urlWebsite": "https://www.verida.io/",
       "urlAppStore": "https://apps.apple.com/tr/app/verida-wallet/id1546599632"
+    },
+    "mattr-wallet": {
+      "urlWebsite": "https://learn.mattr.global/tutorials/wallets/overview"
     },
     "spherity-wallet": {
       "urlWebsite": "https://www.spherity.com/enterprise-identity-wallet"
@@ -84,12 +79,12 @@
     "sphereon-wallet": {
       "urlWebsite": "https://sphereon.com/sphereon-products/sphereon-wallet/"
     },
+    "walt.id": {
+      "urlWebApp": "https://wallet.walt.id/"
+    },
     "yourd-connect": {
       "logo": "https://cdn.yourd.xyz/yourDLogo.png",
       "urlWebsite": "https://www.yourd.xyz/yourd_app"
-    },
-    "walt.id": {
-      "urlWebApp": "https://wallet.walt.id/"
     },
     "yourd-studio": {
       "logo": "https://cdn.yourd.xyz/yourDLogo.png",
@@ -100,12 +95,6 @@
     },
     "vidwallet": {
       "urlWebsite": "https://www.validatedid.com/en/vidchain/vidwallet"
-    },
-    "trisic-platform": {
-      "urlWebsite": "https://trinsic.id/platform/"
-    },
-    "vidcredentials": {
-      "urlWebApp": "https://try.vidchain.net/demo"
     }
   }
 }
